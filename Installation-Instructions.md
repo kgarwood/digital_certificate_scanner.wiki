@@ -18,7 +18,11 @@ PYTHONPATH=. python3 ./digital_certificate_scanner/scanner.py --demo
 ```
 
 ## Run your Production Version
+The scanner application depends on a YML configuration file that is specified in the ```path``` variable
+here:
 ```
 PYTHONPATH=. python3 ./cert_scanner/scanner.py --configuration-path [path]
 ```
+Copy and adapt a new configuration file to suit your purposes.  Base your work on this file:
+[sample configuration file] https://github.com/kgarwood/digital_certificate_scanner/blob/master/src/cert_scanner/config/demo_scanner_configuration.yml
 
