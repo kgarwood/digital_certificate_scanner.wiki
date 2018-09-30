@@ -11,13 +11,13 @@ Only the weekly or monthly counts for certificates are exact; the other two are 
 
 # Reports Produced by the Application
 ## Certificate Spreadsheet Report
-![Certificate spreadsheet report](https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/certificate_spreadsheet_report.png)
+![Certificate spreadsheet report]
+(https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/certificate_spreadsheet_report.png)
 
 ## Dead Certificate Report
 This report lists all the file names that contain certificates which have already expired as of the day before
 the application is run.
-![Dead certificate report]
-(https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/dead_certificate_report.png)
+![Dead certificate report](https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/dead_certificate_report.png)
 
 See the entire example [report] (https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/dead_cert_report-30-Sep-2018.txt).
 
