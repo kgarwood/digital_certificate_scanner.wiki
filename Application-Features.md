@@ -72,5 +72,4 @@ The graph forecasts the number of files that will need to be altered when certif
 
 ## Weekly Releases Graph
 The graph forecasts the number of releases that will be required to publish changes made to all the files that reference certificates that will expire within a year from when the application is run.  Results are broken down by calendar week number.
-![Weekly releases graph]
 (https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/weekly_releases_graph.png)
