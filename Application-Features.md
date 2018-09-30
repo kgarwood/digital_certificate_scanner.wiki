@@ -57,25 +57,35 @@ The graph forecasts the number of files that will need to be altered when certif
 
 ## Monthly Releases Graph
 The graph forecasts the number of releases that will be required to publish changes made to all the files that reference certificates that will expire within a year from when the application is run.  Results are broken down by calendar month.
-![Monthly releases graph]
-(https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/monthly_releases_graph.png)
+
+![Monthly releases graph](https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/monthly_releases_graph.png)
+
+
+
+
 
 ## Weekly Certificates Spreadsheet
 The total number of certificates, files and releases are broken down by calendar week number.
-![Weekly certificates spreadsheet]
-(https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/weekly_results_spreadsheet_report.png)
-See the entire example [spreadsheet] (https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/weekly_results_range_2018-10-01_2019-10-01.csv)
+
+![Weekly certificates spreadsheet](https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/weekly_results_spreadsheet_report.png)
+
+See the entire example
+[spreadsheet](https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/weekly_results_range_2018-10-01_2019-10-01.csv)
+
 
 ## Weekly Certificates Graph
 The graph forecasts the number of digital certificates that will expire within a year of running the application.  Results are broken down by week.
-![Weekly certificates graph]
-(https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/weekly_certificates_graph.png)
+
+![Weekly certificates graph](https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/weekly_certificates_graph.png)
+
 
 ## Weekly Locations Graph
 The graph forecasts the number of files that will need to be altered when certificates expire within a year of running the application.  Results are broken down by calendar week number.  Note this value could count the same file multiple times if it references multiple certificates that will expire within the time frame.
-![Weekly locations graph]
-(https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/weekly_locations_graph.png)
+
+![Weekly locations graph](https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/weekly_locations_graph.png)
 
 ## Weekly Releases Graph
 The graph forecasts the number of releases that will be required to publish changes made to all the files that reference certificates that will expire within a year from when the application is run.  Results are broken down by calendar week number.
-(https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/weekly_releases_graph.png)
+
+![Weekly releases graph](https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/weekly_releases_graph.png)
+
