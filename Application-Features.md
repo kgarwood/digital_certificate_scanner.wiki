@@ -11,8 +11,10 @@ Only the weekly or monthly counts for certificates are exact; the other two are 
 
 # Reports Produced by the Application
 ## Certificate Spreadsheet Report
-![Certificate spreadsheet report]
-(https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/certificate_spreadsheet_report.png)
+![Certificate spreadsheet report](https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/certificate_spreadsheet_report.png)
+
+See the entire generated
+[spreadsheet](https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/cert_expirations_range_2018-10-01_2019-10-01.csv).
 
 ## Dead Certificate Report
 This report lists all the file names that contain certificates which have already expired as of the day before
@@ -25,29 +27,30 @@ See the entire example [report] (https://github.com/kgarwood/digital_certificate
 This is probably the most useful report and it may later be used to automatically e-mail your support team work tickets.  For each digital certificate, it indicates when it is going to expire, what files it appears in and what work would be needed to do a release that publishes the file changes that need to be made.  It lists other
 It lists detailed information about each certificate and where it is located. 
 
-![Detailed certificate report]
-(https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/detailed_certificate_report.png)
 
-See the entire example [report] 
-(https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/detailed_expired_certs_range_2018-10-01_2019-10-01.txt).
+![Detailed certificate report](https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/detailed_certificate_report.png)
 
+See the entire example 
+[report](https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/detailed_expired_certs_range_2018-10-01_2019-10-01.txt).
 
 ## Monthly Certificates Spreadsheet
 The total number of certificates, files and releases are broken down by month.
 ![Monthly certificate spreadsheet report]
 (https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/monthly_results_spreadsheet_report.png)
 
-See the entire sample [spreadsheet] (https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/monthly_results_range_2018-10-01_2019-10-01.csv)
+See the entire sample 
+[spreadsheet](https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/monthly_results_range_2018-10-01_2019-10-01.csv)
 
 ## Monthly Certificates Graph
 The graph forecasts the number of digital certificates that will expire within a year of running the application.  Results are broken down by month.
-![Monthly certificate spreadsheet report]
-(https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/monthly_certificates_graph.png)
+
+![Monthly certificate graph](https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/monthly_certificates_graph.png)
+
 
 ## Monthly Locations Graph
 The graph forecasts the number of files that will need to be altered when certificates expire within a year of running the application.  Results are broken down by month.  Note this value could count the same file multiple times if it references multiple certificates that will expire within the time frame.
-![Monthly locations graph]
-(https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/monthly_locations_graph.png)
+
+![Monthly locations graph](https://github.com/kgarwood/digital_certificate_scanner/blob/master/doc/monthly_locations_graph.png)
 
 ## Monthly Releases Graph
 The graph forecasts the number of releases that will be required to publish changes made to all the files that reference certificates that will expire within a year from when the application is run.  Results are broken down by calendar month.
